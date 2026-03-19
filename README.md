@@ -1,1 +1,1 @@
-# omerli
+Offline Harita altlıkları
